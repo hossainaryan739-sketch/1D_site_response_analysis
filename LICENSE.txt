@@ -1,0 +1,22 @@
+END USER LICENCE AGREEMENT  --  TEMPLATE
+(This is a starting template, not legal advice. Have a lawyer review and complete it before you
+distribute. Replace every [PLACEHOLDER].)
+
+1D Site Response Lab, version 1.0.0
+Copyright (c) [YEAR] [COPYRIGHT HOLDER]. All rights reserved.
+
+1. Grant. [COPYRIGHT HOLDER] grants you a non-exclusive, non-transferable licence to install and use
+   the software on [NUMBER] computer(s) for [your own internal / educational / commercial] purposes.
+2. Restrictions. You may not copy, sell, rent, sublicense or distribute the software, or remove its
+   notices or credits, except as allowed in writing by [COPYRIGHT HOLDER].
+3. Credits. The site response engine and original interface are based on work by Md. Mahadi Hasan,
+   University of Asia Pacific. [Describe the permission or licence under which that work is used.]
+4. No warranty. The software is provided "as is", without warranty of any kind. It is a teaching and
+   preliminary-analysis tool, has been checked against closed-form cases only, and has not been
+   validated against commercial software or field data.
+5. Professional responsibility. Results must be reviewed by a qualified engineer. You are solely
+   responsible for any design or decision made using the software.
+6. Limitation of liability. To the fullest extent permitted by law, [COPYRIGHT HOLDER] is not liable
+   for any loss or damage arising from use of the software.
+7. Third-party components are licensed under their own terms (see THIRD-PARTY-NOTICES.txt).
+8. Governing law: [JURISDICTION].
